@@ -1,66 +1,41 @@
 <div align="center">
-
-# Md Muttakin
-
-### Network & Cybersecurity Engineer
-
-Cisco Routing & Switching · Linux Administration · Firewalls & IDS/SIEM · Network Monitoring & Automation
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Md%20Muttakin-0A66C2?style=flat-square)](https://www.linkedin.com/in/md-muttakin-725a61305/)
-[![Email](https://img.shields.io/badge/Email-zihanm168%40gmail.com-555555?style=flat-square)](mailto:zihanm168@gmail.com)
-![Location](https://img.shields.io/badge/Dhaka-Bangladesh-006A4E?style=flat-square)
-![Open to work](https://img.shields.io/badge/Open%20to-Network%20%7C%20Security%20%7C%20IT%20Support%20roles-2EA44F?style=flat-square)
-
+  <img src="assets/banner.svg" width="100%" alt="Md Muttakin, Network and Cybersecurity Engineer. Animated network diagram: traffic passes a firewall and core switch to user, server and DMZ zones while a hostile packet is dropped.">
 </div>
 
-## About me
+<br>
 
-I am a Computer Science and Engineering graduate from American International University-Bangladesh (AIUB) who builds, secures and monitors network infrastructure. My work is hands-on: each project below is a lab I designed, configured, attack-tested inside an isolated environment, defended, and documented with test evidence.
+I build enterprise networks on a single laptop, lock them down, then attack them from Kali to see what my own defences miss. What I find becomes an incident report. What holds becomes a test.
 
-- **Build:** segmented networks with VLANs, inter-VLAN routing, OSPF, ACLs, NAT, DHCP and DNS on Cisco IOS and Linux
-- **Secure:** pfSense, nftables and UFW firewalls, port security, DHCP snooping, SSH hardening, SNMPv3 and WireGuard VPN
-- **Detect:** Suricata IDS, Wazuh, Wireshark and Nmap for traffic analysis, alert triage and incident reports
-- **Automate and monitor:** Ansible, Python and Bash with LibreNMS, Zabbix, Grafana and NetBox
-- **Looking for:** Network Engineer, Junior Network Security / SOC Analyst and IT Support roles
+<div align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal session: the lab test suite passes segmentation, health checks, OSPF adjacency and IDS checks. Status: open to work as network engineer, network security or SOC analyst.">
+</div>
 
-## Featured projects
+<img src="assets/divider.svg" width="100%" alt="">
 
-| Project | What it shows | Stack |
-|---|---|---|
-| [Enterprise Infrastructure & Cybersecurity Lab](https://github.com/muttakin210/Enterprise-Infrastructure-Security-Lab) | Five-zone enterprise network behind a default-deny pfSense firewall. Monitored over SNMPv3, hardened, attack-tested from Kali Linux and defended with Suricata and Wazuh active response. Backed by 36/36 health checks, a 51/51 connectivity matrix and 7 incident reports. | pfSense, Cisco, Ubuntu, LibreNMS, Suricata, Wazuh, Kali Linux |
-| [Enterprise Network Infrastructure: Cisco & Linux](https://github.com/muttakin210/Enterprise-Network-Infrastructure-Cisco-Linux) | Two-site (HQ and branch) network with 7 VLANs, OSPF over the WAN, ACLs, central DHCP and DNS, a WireGuard VPN, Ansible config backups and monitoring dashboards. Verified by 22 documented tests. | Cisco IOS, Ubuntu Server, Ansible, Python, LibreNMS, Zabbix, Grafana, NetBox |
-| [SecureHome SOC](https://github.com/muttakin210/securehome-soc) | Segmented home network with a Security Operations Center: attack, detect with an IDS, and explain each alert down to the packet. | Cisco IOS, Raspberry Pi, Suricata, nftables, Loki, Grafana |
-| [DNS Tunneling Detection in Encrypted Traffic](https://github.com/muttakin210/DNS-Tunneling-Detection-in-Encrypted-Traffic-Using-Machine-Learning) | Machine-learning approach to detecting DNS tunneling hidden inside encrypted traffic. | Python, Jupyter Notebook, machine learning |
+## Labs
 
-## Skills
+<p align="center">
+  <a href="https://github.com/muttakin210/Enterprise-Infrastructure-Security-Lab"><img src="assets/card-security-lab.svg" width="49%" alt="Infrastructure and Security Lab: five zones behind a default-deny pfSense firewall, attacked from Kali, defended with Suricata and Wazuh."></a>
+  <a href="https://github.com/muttakin210/Enterprise-Network-Infrastructure-Cisco-Linux"><img src="assets/card-enterprise-network.svg" width="49%" alt="Two-Site Enterprise Network: HQ and branch joined by OSPF with 7 VLANs, ACLs, a WireGuard VPN, Ansible backups and dashboards."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/muttakin210/securehome-soc"><img src="assets/card-securehome-soc.svg" width="49%" alt="SecureHome SOC: a home network with its own SOC. Launch the attack, catch it on the IDS, explain it packet by packet."></a>
+  <a href="https://github.com/muttakin210/DNS-Tunneling-Detection-in-Encrypted-Traffic-Using-Machine-Learning"><img src="assets/card-dns-tunneling.svg" width="49%" alt="DNS Tunnel Detection: machine learning that spots DNS tunnels hiding inside encrypted traffic."></a>
+</p>
 
-| Area | Tools and technologies |
-|---|---|
-| Networking | TCP/IP and OSI model, IPv4 subnetting and VLSM, VLANs, trunking, inter-VLAN routing, static routing, RIP, OSPF, EIGRP, DHCP and DHCP relay, DNS, NAT/PAT, ACLs, Rapid-PVST |
-| Network security | pfSense, nftables, UFW, port security, DHCP snooping, BPDU Guard, SSH hardening, SNMPv3, WireGuard VPN |
-| Detection and analysis | Suricata, Wazuh, Wireshark, tcpdump, Nmap |
-| Linux and virtualization | Ubuntu Server, Kali Linux, BIND9, Kea DHCP, Nginx, rsyslog, VMware, VirtualBox |
-| Automation and monitoring | Ansible, Python, Bash, LibreNMS, Zabbix, Grafana, NetBox, Syslog |
-| Tools | Cisco Packet Tracer, Git and GitHub, VS Code |
-| Programming | Python, C++, C#, SQL |
+## Toolbox, by OSI layer
 
-## Experience
+<div align="center">
+  <img src="assets/osi-stack.svg" width="100%" alt="Tools mapped to the OSI model, from BIND9, Kea and Nginx at layer 7 down to VLANs and port security at layer 2, with Wireshark, Suricata, Wazuh, Ansible, Zabbix and Grafana across every layer.">
+</div>
 
-**IT Intern, Janata Bank PLC**
-Supported branch staff by troubleshooting computer hardware, software, printer and network issues, and assisted with documentation and daily office operations.
+<img src="assets/divider.svg" width="100%" alt="">
 
-## Education
+## Get in touch
 
-**BSc in Computer Science and Engineering**
-American International University-Bangladesh (AIUB), 2023 to 2026
+I am looking for a Network Engineer, Network Security or SOC Analyst role, in Dhaka or remote.
 
-## Other work
-
-- [RoadWatch BD](https://github.com/muttakin210/roadwatch-bd): computer-vision pipeline and web app that finds traffic jams, mid-road bus stops and wrong-way driving in Bangladeshi traffic videos
-- [StudyHub](https://github.com/muttakin210/Studyhub): collaborative platform for sharing student notes and slides, with student, moderator and admin roles
-- [AI Photo & Video Coach](https://github.com/muttakin210/ai-photo-video-coach): quality scoring and platform-fit feedback for photos and videos (FastAPI, OpenCV)
-
-## Contact
-
-- LinkedIn: [linkedin.com/in/md-muttakin-725a61305](https://www.linkedin.com/in/md-muttakin-725a61305/)
-- Email: [zihanm168@gmail.com](mailto:zihanm168@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/md-muttakin-725a61305/"><img src="https://img.shields.io/badge/LinkedIn-Md%20Muttakin-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:zihanm168@gmail.com"><img src="https://img.shields.io/badge/Email-zihanm168%40gmail.com-0d1117?style=for-the-badge&labelColor=34d399" alt="Email"></a>
+</p>

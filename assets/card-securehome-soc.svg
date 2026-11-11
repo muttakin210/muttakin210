@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 208" role="img" aria-labelledby="ct cd">
+<title id="ct">SecureHome SOC</title>
+<desc id="cd">A home network with its own SOC. Launch the attack, catch it on the IDS, explain it packet by packet. Layer 2 to Layer 7 | every alert explained. Built with Raspberry Pi, Suricata, nftables, Grafana.</desc>
+<defs>
+<linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0c1826"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#c084fc" stop-opacity="0"/><stop offset=".5" stop-color="#c084fc"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></linearGradient>
+<radialGradient id="cg" cx="360" cy="54" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c084fc" stop-opacity=".13"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></radialGradient>
+<clipPath id="cc"><rect width="412" height="208" rx="14"/></clipPath>
+</defs>
+<style>.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+</style>
+<g clip-path="url(#cc)">
+<rect width="412" height="208" fill="url(#cbg)"/>
+<rect width="412" height="208" fill="url(#cg)"/>
+<rect width="412" height="2" fill="#c084fc" fill-opacity=".35"/>
+<rect x="-140" width="140" height="2" fill="url(#shine)"><animate attributeName="x" values="-140;412" dur="3.2s" repeatCount="indefinite"/></rect>
+</g>
+<rect x=".75" y=".75" width="410.5" height="206.5" rx="13.5" fill="none" stroke="#223043" stroke-width="1.5"/>
+<text class="mono" x="24.0" y="38.0" font-size="10" fill="#c084fc" text-anchor="start" textLength="105.0">LAB 03 / DETECT</text>
+<text class="sans" x="24" y="68" font-size="19" font-weight="700" fill="#f0f6fc">SecureHome SOC</text>
+<text class="sans" x="24" y="96" font-size="13" fill="#9fb3c8">A home network with its own SOC. Launch the attack,</text>
+<text class="sans" x="24" y="115" font-size="13" fill="#9fb3c8">catch it on the IDS, explain it packet by packet.</text>
+<circle cx="28" cy="143" r="3.5" fill="#c084fc" class="pulse"/>
+<text class="mono" x="40.0" y="147.0" font-size="11" fill="#c084fc" text-anchor="start" textLength="277.2">Layer 2 to Layer 7 | every alert explained</text>
+<rect x="24.0" y="166" width="91.6" height="22" rx="11" fill="#c084fc" fill-opacity=".1" stroke="#c084fc" stroke-opacity=".4"/><text class="mono" x="32.0" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start" textLength="75.6">Raspberry Pi</text><rect x="121.6" y="166" width="66.4" height="22" rx="11" fill="#c084fc" fill-opacity=".1" stroke="#c084fc" stroke-opacity=".4"/><text class="mono" x="129.6" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start" textLength="50.4">Suricata</text><rect x="194.0" y="166" width="66.4" height="22" rx="11" fill="#c084fc" fill-opacity=".1" stroke="#c084fc" stroke-opacity=".4"/><text class="mono" x="202.0" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start" textLength="50.4">nftables</text><rect x="266.4" y="166" width="60.1" height="22" rx="11" fill="#c084fc" fill-opacity=".1" stroke="#c084fc" stroke-opacity=".4"/><text class="mono" x="274.4" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start" textLength="44.1">Grafana</text>
+<g transform="translate(360 54)"><circle r="25" fill="#0f1823" stroke="#c084fc" stroke-opacity=".55" stroke-width="1.5"/><circle r="16" fill="none" stroke="#c084fc" stroke-opacity=".25"/><circle r="7" fill="none" stroke="#c084fc" stroke-opacity=".25"/><g><path d="M0 0 L0 -25 A25 25 0 0 0 -17.68 -17.68 Z" fill="#c084fc" fill-opacity=".28"/><path d="M0 0 V-25" stroke="#c084fc" stroke-width="1.6"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3.6s" repeatCount="indefinite"/></g><circle cx="10" cy="-8" r="2.3" fill="#f87171" opacity="0"><animate attributeName="opacity" values="0;0;1;.15;0" keyTimes="0;0.12;0.16;0.54;1" dur="3.6s" repeatCount="indefinite"/></circle><circle cx="-11" cy="9" r="2.3" fill="#f87171" opacity="0"><animate attributeName="opacity" values="0;0;1;.15;0" keyTimes="0;0.62;0.66;0.98;1" dur="3.6s" repeatCount="indefinite"/></circle></g>
+</svg>

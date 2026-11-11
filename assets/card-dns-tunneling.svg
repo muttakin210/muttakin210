@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 208" role="img" aria-labelledby="ct cd">
+<title id="ct">DNS Tunnel Detection</title>
+<desc id="cd">Machine learning that spots DNS tunnels hiding inside encrypted traffic. Python notebook | traffic classification. Built with Python, Jupyter, Machine learning.</desc>
+<defs>
+<linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0c1826"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity="0"/><stop offset=".5" stop-color="#fbbf24"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></linearGradient>
+<radialGradient id="cg" cx="360" cy="54" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbbf24" stop-opacity=".13"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+<clipPath id="cc"><rect width="412" height="208" rx="14"/></clipPath>
+</defs>
+<style>.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+</style>
+<g clip-path="url(#cc)">
+<rect width="412" height="208" fill="url(#cbg)"/>
+<rect width="412" height="208" fill="url(#cg)"/>
+<rect width="412" height="2" fill="#fbbf24" fill-opacity=".35"/>
+<rect x="-140" width="140" height="2" fill="url(#shine)"><animate attributeName="x" values="-140;412" dur="3.2s" repeatCount="indefinite"/></rect>
+</g>
+<rect x=".75" y=".75" width="410.5" height="206.5" rx="13.5" fill="none" stroke="#223043" stroke-width="1.5"/>
+<text class="mono" x="24.0" y="38.0" font-size="10" fill="#fbbf24" text-anchor="start" textLength="91.0">RESEARCH / ML</text>
+<text class="sans" x="24" y="68" font-size="19" font-weight="700" fill="#f0f6fc">DNS Tunnel Detection</text>
+<text class="sans" x="24" y="96" font-size="13" fill="#9fb3c8">Machine learning that spots DNS tunnels hiding</text>
+<text class="sans" x="24" y="115" font-size="13" fill="#9fb3c8">inside encrypted traffic.</text>
+<circle cx="28" cy="143" r="3.5" fill="#fbbf24" class="pulse"/>
+<text class="mono" x="40.0" y="147.0" font-size="11" fill="#fbbf24" text-anchor="start" textLength="264.0">Python notebook | traffic classification</text>
+<rect x="24.0" y="166" width="53.8" height="22" rx="11" fill="#fbbf24" fill-opacity=".1" stroke="#fbbf24" stroke-opacity=".4"/><text class="mono" x="32.0" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start" textLength="37.8">Python</text><rect x="83.8" y="166" width="60.1" height="22" rx="11" fill="#fbbf24" fill-opacity=".1" stroke="#fbbf24" stroke-opacity=".4"/><text class="mono" x="91.8" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start" textLength="44.1">Jupyter</text><rect x="149.9" y="166" width="116.8" height="22" rx="11" fill="#fbbf24" fill-opacity=".1" stroke="#fbbf24" stroke-opacity=".4"/><text class="mono" x="157.9" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start" textLength="100.8">Machine learning</text>
+<g transform="translate(360 54)"><rect x="-32" y="-23" width="64" height="46" rx="9" fill="#0f1823" stroke="#2b3b52"/><polyline points="-26,5 -20,1 -14,7 -8,2 -3,6 2,-14 6,9 12,3 18,6 26,2" fill="none" stroke="#fbbf24" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><circle cx="2" cy="-14" r="3" fill="none" stroke="#f87171" stroke-width="1.4"><animate attributeName="r" values="3;9" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="2" cy="-14" r="2.2" fill="#f87171"/><path d="M0 -18 V18" stroke="#fff" stroke-opacity=".3"><animateTransform attributeName="transform" type="translate" values="-27 0;27 0" dur="3s" repeatCount="indefinite"/></path></g>
+</svg>
