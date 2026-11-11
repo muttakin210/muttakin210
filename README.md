@@ -1,120 +1,66 @@
-<!-- Header Banner -->
 <div align="center">
 
-```
-███╗   ███╗██████╗     ███╗   ███╗██╗   ██╗████████╗████████╗ █████╗ ██╗  ██╗██╗███╗   ██╗
-████╗ ████║██╔══██╗    ████╗ ████║██║   ██║╚══██╔══╝╚══██╔══╝██╔══██╗██║ ██╔╝██║████╗  ██║
-██╔████╔██║██║  ██║    ██╔████╔██║██║   ██║   ██║      ██║   ███████║█████╔╝ ██║██╔██╗ ██║
-██║╚██╔╝██║██║  ██║    ██║╚██╔╝██║██║   ██║   ██║      ██║   ██╔══██║██╔═██╗ ██║██║╚██╗██║
-██║ ╚═╝ ██║██████╔╝    ██║ ╚═╝ ██║╚██████╔╝   ██║      ██║   ██║  ██║██║  ██╗██║██║ ╚████║
-╚═╝     ╚═╝╚═════╝     ╚═╝     ╚═╝ ╚═════╝    ╚═╝      ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝
-```
+# Md Muttakin
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&background=00000000&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%92%BB;Backend+Engineer+%E2%9A%99%EF%B8%8F;ML+Enthusiast+%F0%9F%A4%96;Student+%7C+Builder+%7C+Learner)](https://git.io/typing-svg)
+### Network & Cybersecurity Engineer
 
-<img src="https://komarev.com/ghpvc/?username=muttakin210&style=for-the-badge&color=00ff41&labelColor=0d1117" alt="Profile Views"/>
+Cisco Routing & Switching · Linux Administration · Firewalls & IDS/SIEM · Network Monitoring & Automation
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Md%20Muttakin-0A66C2?style=flat-square)](https://www.linkedin.com/in/md-muttakin-725a61305/)
+[![Email](https://img.shields.io/badge/Email-zihanm168%40gmail.com-555555?style=flat-square)](mailto:zihanm168@gmail.com)
+![Location](https://img.shields.io/badge/Dhaka-Bangladesh-006A4E?style=flat-square)
+![Open to work](https://img.shields.io/badge/Open%20to-Network%20%7C%20Security%20%7C%20IT%20Support%20roles-2EA44F?style=flat-square)
 
 </div>
 
----
+## About me
 
-<!-- Terminal Style About Section -->
-```bash
-┌──(muttakin㉿dev)-[~]
-└─$ whoami
+I am a Computer Science and Engineering graduate from American International University-Bangladesh (AIUB) who builds, secures and monitors network infrastructure. My work is hands-on: each project below is a lab I designed, configured, attack-tested inside an isolated environment, defended, and documented with test evidence.
 
-  Name    : Md Muttakin
-  Role    : Full-Stack Developer | Backend Engineer | ML Enthusiast
-  Status  : Student & Building Cool Things
-  Focus   : Web Dev · Backend Systems · Machine Learning
-  OS      : Always Compiling...
+- **Build:** segmented networks with VLANs, inter-VLAN routing, OSPF, ACLs, NAT, DHCP and DNS on Cisco IOS and Linux
+- **Secure:** pfSense, nftables and UFW firewalls, port security, DHCP snooping, SSH hardening, SNMPv3 and WireGuard VPN
+- **Detect:** Suricata IDS, Wazuh, Wireshark and Nmap for traffic analysis, alert triage and incident reports
+- **Automate and monitor:** Ansible, Python and Bash with LibreNMS, Zabbix, Grafana and NetBox
+- **Looking for:** Network Engineer, Junior Network Security / SOC Analyst and IT Support roles
 
-┌──(muttakin㉿dev)-[~]
-└─$ cat /etc/motto
+## Featured projects
 
-  "Code is poetry written in logic."
-```
+| Project | What it shows | Stack |
+|---|---|---|
+| [Enterprise Infrastructure & Cybersecurity Lab](https://github.com/muttakin210/Enterprise-Infrastructure-Security-Lab) | Five-zone enterprise network behind a default-deny pfSense firewall. Monitored over SNMPv3, hardened, attack-tested from Kali Linux and defended with Suricata and Wazuh active response. Backed by 36/36 health checks, a 51/51 connectivity matrix and 7 incident reports. | pfSense, Cisco, Ubuntu, LibreNMS, Suricata, Wazuh, Kali Linux |
+| [Enterprise Network Infrastructure: Cisco & Linux](https://github.com/muttakin210/Enterprise-Network-Infrastructure-Cisco-Linux) | Two-site (HQ and branch) network with 7 VLANs, OSPF over the WAN, ACLs, central DHCP and DNS, a WireGuard VPN, Ansible config backups and monitoring dashboards. Verified by 22 documented tests. | Cisco IOS, Ubuntu Server, Ansible, Python, LibreNMS, Zabbix, Grafana, NetBox |
+| [SecureHome SOC](https://github.com/muttakin210/securehome-soc) | Segmented home network with a Security Operations Center: attack, detect with an IDS, and explain each alert down to the packet. | Cisco IOS, Raspberry Pi, Suricata, nftables, Loki, Grafana |
+| [DNS Tunneling Detection in Encrypted Traffic](https://github.com/muttakin210/DNS-Tunneling-Detection-in-Encrypted-Traffic-Using-Machine-Learning) | Machine-learning approach to detecting DNS tunneling hidden inside encrypted traffic. | Python, Jupyter Notebook, machine learning |
 
----
+## Skills
 
-<!-- Skills Section -->
-## 🖥️ Tech Stack
+| Area | Tools and technologies |
+|---|---|
+| Networking | TCP/IP and OSI model, IPv4 subnetting and VLSM, VLANs, trunking, inter-VLAN routing, static routing, RIP, OSPF, EIGRP, DHCP and DHCP relay, DNS, NAT/PAT, ACLs, Rapid-PVST |
+| Network security | pfSense, nftables, UFW, port security, DHCP snooping, BPDU Guard, SSH hardening, SNMPv3, WireGuard VPN |
+| Detection and analysis | Suricata, Wazuh, Wireshark, tcpdump, Nmap |
+| Linux and virtualization | Ubuntu Server, Kali Linux, BIND9, Kea DHCP, Nginx, rsyslog, VMware, VirtualBox |
+| Automation and monitoring | Ansible, Python, Bash, LibreNMS, Zabbix, Grafana, NetBox, Syslog |
+| Tools | Cisco Packet Tracer, Git and GitHub, VS Code |
+| Programming | Python, C++, C#, SQL |
 
-### Languages
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00FF41)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00FF41)
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00FF41)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=00FF41)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=00FF41)
+## Experience
 
-### Frontend
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00FF41)
+**IT Intern, Janata Bank PLC**
+Supported branch staff by troubleshooting computer hardware, software, printer and network issues, and assisted with documentation and daily office operations.
 
-### Backend & Runtime
-![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=00FF41)
+## Education
 
-### Machine Learning
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=00FF41)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=00FF41)
-![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=00FF41)
+**BSc in Computer Science and Engineering**
+American International University-Bangladesh (AIUB), 2023 to 2026
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00FF41)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00FF41)
-![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=00FF41)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=00FF41)
+## Other work
 
----
+- [RoadWatch BD](https://github.com/muttakin210/roadwatch-bd): computer-vision pipeline and web app that finds traffic jams, mid-road bus stops and wrong-way driving in Bangladeshi traffic videos
+- [StudyHub](https://github.com/muttakin210/Studyhub): collaborative platform for sharing student notes and slides, with student, moderator and admin roles
+- [AI Photo & Video Coach](https://github.com/muttakin210/ai-photo-video-coach): quality scoring and platform-fit feedback for photos and videos (FastAPI, OpenCV)
 
-<!-- GitHub Stats -->
-## 📊 GitHub Stats
+## Contact
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=muttakin210&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&bg_color=0d1117&border_color=00FF41&icon_color=00FF41&title_color=00FF41"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muttakin210&layout=compact&langs_count=8&theme=chartreuse-dark&bg_color=0d1117&border_color=00FF41&title_color=00FF41"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=muttakin210&theme=dark&background=0D1117&border=00FF41&stroke=00FF41&ring=00FF41&fire=00CC33&currStreakLabel=00FF41&sideLabels=00FF41&dates=888888)](https://git.io/streak-stats)
-
-</div>
-
----
-
-<!-- Activity Graph -->
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Muttakin's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=muttakin210&bg_color=0d1117&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=false&border_color=00FF41)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-<!-- Terminal Footer -->
-```
-┌──(muttakin㉿dev)-[~]
-└─$ ping -c 4 github.com/muttakin210
-
-  PING github.com: 64 bytes from muttakin210
-  64 bytes: icmp_seq=1 ttl=64 time=🔥 ms  → Always Learning
-  64 bytes: icmp_seq=2 ttl=64 time=💻 ms  → Always Building
-  64 bytes: icmp_seq=3 ttl=64 time=🚀 ms  → Always Shipping
-  64 bytes: icmp_seq=4 ttl=64 time=⚡ ms  → Always Improving
-
-  --- 4 packets transmitted, 4 received, 0% packet loss ---
-
-┌──(muttakin㉿dev)-[~]
-└─$ █
-```
-
-<div align="center">
-
-*"The best way to predict the future is to build it."*
-
-</div>
+- LinkedIn: [linkedin.com/in/md-muttakin-725a61305](https://www.linkedin.com/in/md-muttakin-725a61305/)
+- Email: [zihanm168@gmail.com](mailto:zihanm168@gmail.com)
