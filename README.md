@@ -22,6 +22,9 @@ I build enterprise networks on a single laptop, lock them down, then attack them
   <a href="https://github.com/muttakin210/securehome-soc"><img src="assets/card-securehome-soc.svg" width="49%" alt="SecureHome SOC: a home network with its own SOC. Launch the attack, catch it on the IDS, explain it packet by packet."></a>
   <a href="https://github.com/muttakin210/DNS-Tunneling-Detection-in-Encrypted-Traffic-Using-Machine-Learning"><img src="assets/card-dns-tunneling.svg" width="49%" alt="DNS Tunnel Detection: machine learning that spots DNS tunnels hiding inside encrypted traffic."></a>
 </p>
+<p align="center">
+  <a href="https://github.com/muttakin210/enterprise-network-design"><img src="assets/card-enterprise-design.svg" width="49%" alt="Enterprise Network Design: dual-ISP BGP edge, multi-area OSPF, HSRP and a GRE-over-IPsec branch VPN, with Netmiko, Ansible and NAPALM automation. Built for Cisco Packet Tracer."></a>
+</p>
 
 ## Toolbox, by OSI layer
 

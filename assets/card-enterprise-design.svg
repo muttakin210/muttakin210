@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 208" role="img" aria-labelledby="dt dd">
+<title id="dt">Enterprise Network Design</title>
+<desc id="dd">Dual-ISP BGP Internet edge, multi-area OSPF, HSRP first-hop redundancy and a GRE-over-IPsec branch VPN, with a Netmiko/Ansible/NAPALM automation layer. 11 advanced topics | 10 devices | OSPF + BGP. Built for Cisco Packet Tracer.</desc>
+<defs>
+<linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#140c26"/></linearGradient>
+<linearGradient id="dshine" x1="0" x2="1"><stop offset="0" stop-color="#a371f7" stop-opacity="0"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></linearGradient>
+<radialGradient id="dcg" cx="360" cy="54" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a371f7" stop-opacity=".14"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient>
+<clipPath id="dcc"><rect width="412" height="208" rx="14"/></clipPath>
+</defs>
+<style>.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+</style>
+<g clip-path="url(#dcc)">
+<rect width="412" height="208" fill="url(#dbg)"/>
+<rect width="412" height="208" fill="url(#dcg)"/>
+<rect width="412" height="2" fill="#a371f7" fill-opacity=".35"/>
+<rect x="-140" width="140" height="2" fill="url(#dshine)"><animate attributeName="x" values="-140;412" dur="3.2s" repeatCount="indefinite"/></rect>
+</g>
+<rect x=".75" y=".75" width="410.5" height="206.5" rx="13.5" fill="none" stroke="#2a2340" stroke-width="1.5"/>
+<text class="mono" x="24" y="38" font-size="10" fill="#a371f7" text-anchor="start">LAB 05 / CISCO</text>
+<text class="sans" x="24" y="68" font-size="19" font-weight="700" fill="#f0f6fc">Enterprise Network Design</text>
+<text class="sans" x="24" y="96" font-size="13" fill="#b4a8d0">Dual-ISP BGP edge, multi-area OSPF, HSRP, and a</text>
+<text class="sans" x="24" y="115" font-size="13" fill="#b4a8d0">GRE-over-IPsec branch VPN — built in Packet Tracer.</text>
+<circle cx="28" cy="143" r="3.5" fill="#a371f7" class="pulse"/>
+<text class="mono" x="40" y="147" font-size="11" fill="#a371f7" text-anchor="start">11 topics | OSPF + BGP | HSRP + dual-ISP</text>
+<rect x="24" y="166" width="94" height="22" rx="11" fill="#a371f7" fill-opacity=".1" stroke="#a371f7" stroke-opacity=".4"/><text class="mono" x="34" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start">Packet Tracer</text>
+<rect x="124" y="166" width="34" height="22" rx="11" fill="#a371f7" fill-opacity=".1" stroke="#a371f7" stroke-opacity=".4"/><text class="mono" x="132" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start">BGP</text>
+<rect x="164" y="166" width="40" height="22" rx="11" fill="#a371f7" fill-opacity=".1" stroke="#a371f7" stroke-opacity=".4"/><text class="mono" x="172" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start">OSPF</text>
+<rect x="210" y="166" width="40" height="22" rx="11" fill="#a371f7" fill-opacity=".1" stroke="#a371f7" stroke-opacity=".4"/><text class="mono" x="218" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start">HSRP</text>
+<rect x="256" y="166" width="58" height="22" rx="11" fill="#a371f7" fill-opacity=".1" stroke="#a371f7" stroke-opacity=".4"/><text class="mono" x="264" y="180.5" font-size="10.5" fill="#d7e0ea" text-anchor="start">Netmiko</text>
+<g transform="translate(360 54)"><path d="M-16 -13 L0 0 L-16 13" fill="none" stroke="#3a2f55" stroke-width="1.5"/><path d="M16 -13 L0 0 L16 13" fill="none" stroke="#3a2f55" stroke-width="1.5"/><rect x="-36" y="-24" width="24" height="18" rx="5" fill="#160f28" stroke="#a371f7" stroke-width="1.5"/><rect x="-36" y="6" width="24" height="18" rx="5" fill="#160f28" stroke="#a371f7" stroke-width="1.5"/><rect x="12" y="-9" width="24" height="18" rx="5" fill="#160f28" stroke="#a371f7" stroke-width="1.6"/><text class="mono" x="-24" y="-11.5" font-size="7.5" fill="#a371f7" text-anchor="middle" font-weight="700">ISP1</text><text class="mono" x="-24" y="18.5" font-size="7.5" fill="#a371f7" text-anchor="middle" font-weight="700">ISP2</text><text class="mono" x="24" y="3.5" font-size="7.5" fill="#a371f7" text-anchor="middle" font-weight="700">HQ</text><circle r="2.6" fill="#e9ddff"><animateMotion dur="2.2s" repeatCount="indefinite" path="M-24 -15 L0 0 L24 0"/></circle><circle r="2.6" fill="#e9ddff"><animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite" path="M-24 15 L0 0 L24 0"/></circle></g>
+</svg>
