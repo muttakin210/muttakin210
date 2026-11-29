@@ -31,6 +31,14 @@ I build enterprise networks on a single laptop, lock them down, then attack them
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+## Contribution snake
+
+<div align="center">
+  <img src="assets/contrib-snake.svg" width="100%" alt="An animated snake winding through a GitHub-style contribution grid, lighting and clearing the squares as it passes.">
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## Get in touch
 
 I am looking for a Network Engineer, Network Security or SOC Analyst role, in Dhaka or remote.
