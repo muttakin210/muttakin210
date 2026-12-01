@@ -18,6 +18,10 @@ I build enterprise networks on a single laptop, lock them down, then attack them
   <img src="assets/vlan-flow.svg" width="100%" alt="Inter-VLAN routing animation: packets leave a Staff VLAN host, travel up the 802.1Q trunk through the router-on-a-stick sub-interfaces, and come back down to hosts in the ATM and Guest VLANs.">
 </div>
 
+<div align="center">
+  <img src="assets/ospf-flow.svg" width="100%" alt="OSPF routing animation: routers form FULL adjacencies in area 0, traffic follows the shortest path across the top, then a link fails and OSPF reroutes the traffic over the backup path within a second.">
+</div>
+
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Labs
