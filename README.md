@@ -24,6 +24,7 @@ I build enterprise networks on a single laptop, lock them down, then attack them
 </p>
 <p align="center">
   <a href="https://github.com/muttakin210/enterprise-network-design"><img src="assets/card-enterprise-design.svg" width="49%" alt="Enterprise Network Design: dual-ISP BGP edge, multi-area OSPF, HSRP and a GRE-over-IPsec branch VPN, with Netmiko, Ansible and NAPALM automation. Built for Cisco Packet Tracer."></a>
+  <a href="https://github.com/muttakin210/multi-branch-bank-network"><img src="assets/card-bank-network.svg" width="49%" alt="Multi-Branch Bank Network: dual-ISP core, three city branches with Staff, ATM and Guest VLANs, multi-area OSPF, VTP, NAT, DHCP and ACL segmentation. Built and verified working in Cisco Packet Tracer."></a>
 </p>
 
 ## Toolbox, by OSI layer
