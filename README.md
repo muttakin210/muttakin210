@@ -10,6 +10,14 @@ I build enterprise networks on a single laptop, lock them down, then attack them
   <img src="assets/terminal.svg" width="100%" alt="Terminal session: the lab test suite passes segmentation, health checks, OSPF adjacency and IDS checks. Status: open to work as network engineer, network security or SOC analyst.">
 </div>
 
+<div align="center">
+  <img src="assets/hacker-hero.svg" width="100%" alt="Ethical-hacker terminal over a matrix-rain backdrop: nmap scan, an exploit attempt caught and logged by the Suricata IDS, blocked by ACL and port-security — hardened and monitored.">
+</div>
+
+<div align="center">
+  <img src="assets/vlan-flow.svg" width="100%" alt="Inter-VLAN routing animation: packets leave a Staff VLAN host, travel up the 802.1Q trunk through the router-on-a-stick sub-interfaces, and come back down to hosts in the ATM and Guest VLANs.">
+</div>
+
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Labs
